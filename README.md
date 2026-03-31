@@ -28,9 +28,7 @@ spoopy-guest-facility-system/
 │  ├─ BTTask_ReserveFacilitySlot.cpp
 │  ├─ BTTask_Interact.h
 │  └─ BTTask_Interact.cpp
-└─ docs/
-   ├─ system-overview.md
-   └─ sample-notes.md
+
 ```
 
 ---
